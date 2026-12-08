@@ -81,8 +81,8 @@ const SmoothInfiniteScroll = ({
   }, [scrollDirection, totalWrapHeight]);
 
   useAnimatedReaction(
-    () => scrollY.value,
-    (y) => {
+    () => scrollY.value, //ra2b kemt scrollY
+    (y) => { //lama el kema tt8yr nafz da w y hya el kema el gdeda L scrollY
       if (scrollDirection === 'down') {
         if (y >= totalContentHeight) {
           scrollY.value = 0;
