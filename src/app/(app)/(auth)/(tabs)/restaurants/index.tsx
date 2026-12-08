@@ -1,12 +1,1 @@
-import { View, Text } from 'react-native'
-import React from 'react'
-
-const Restaurants = () => {
-  return (
-    <View>
-      <Text>Restaurants</Text>
-    </View>
-  )
-}
-
-export default Restaurants
+export {default} from '@/components/screens/RestaurantListPage'
