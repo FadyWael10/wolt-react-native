@@ -106,6 +106,7 @@ const SmoothInfiniteScroll = ({
       contentContainerStyle={styles.container}
       ref={scrollRef}
       scrollEnabled={false}
+     
       showsVerticalScrollIndicator={false}>
       {items.map((item, idx) => (
         <View key={idx} style={[styles.iconContainer, { backgroundColor: item.color }]}>
