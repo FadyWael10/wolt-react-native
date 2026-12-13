@@ -14,7 +14,11 @@ const Page = () => {
 
   const continueAsGuest = () => {
     setIsGuest(true);
+   
   };
+
+
+
 
   return (
     <View style={styles.container}>
@@ -34,7 +38,7 @@ const Page = () => {
         </Animated.View>
 
         <Animated.View entering={FadeInDown.delay(300)}>
-          <TouchableOpacity style={styles.facebookButton}>
+          <TouchableOpacity  style={styles.facebookButton}>
             <FontAwesome5 name="facebook" size={18} color="#000000" />
             <Text style={styles.facebookButtonText}>Continue with Facebook</Text>
           </TouchableOpacity>

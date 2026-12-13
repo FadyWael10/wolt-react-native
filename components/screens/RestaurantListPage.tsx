@@ -1,26 +1,27 @@
 import { CategoryList } from '@/components/CategoryList';
-// import RestaurantHeader from '@/components/RestaurantHeader';
 import RestaurantList from '@/components/RestaurantList';
 import { Fonts } from '@/constants/theme';
 import { StyleSheet, Text, View } from 'react-native';
 import Animated, { useAnimatedScrollHandler, useSharedValue } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import RestaurantHeader from '../RestaurantHeader';
 const HEADER_HEIGHT = 60;
 const RestaurantListPage = () => {
   const insets = useSafeAreaInsets();
-//   const scrollOffset = useSharedValue(0);
+  const scrollOffset = useSharedValue(0);
 
-//   const scrollHandler = useAnimatedScrollHandler({
-//     onScroll: (event) => {
-//       scrollOffset.value = event.contentOffset.y;
-//     },
-//   });
+  const scrollHandler = useAnimatedScrollHandler({
+    onScroll: (event) => {
+      scrollOffset.value = event.contentOffset.y;
+    },
+  });
+
   return (
     <View style={styles.container}>
-      {/* <RestaurantHeader title="Restaurants" scrollOffset={scrollOffset} /> */}
+      <RestaurantHeader title="Restaurants" scrollOffset={scrollOffset}/>
       <Animated.ScrollView
-        // onScroll={scrollHandler}
-        // scrollEventThrottle={16}
+      onScroll={scrollHandler}
+      scrollEventThrottle={16}
         showsVerticalScrollIndicator={false}
         contentContainerStyle={{ paddingTop: insets.top + 60 }}>
         <Text style={styles.pageTitle}>Restaurants</Text>

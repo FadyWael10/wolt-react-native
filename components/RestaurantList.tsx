@@ -3,6 +3,7 @@ import { useRestaurants } from '@/hooks/useRestaurants';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { Link } from 'expo-router';
 import { ActivityIndicator, Image, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
+
 const RestaurantList = () => {
   const { data: restaurants, isLoading, error } = useRestaurants();
 
@@ -29,7 +30,6 @@ const RestaurantList = () => {
     <>
       {restaurants?.map((item) => (
         <View key={item.id}>
-          {/* <Link href={`/(modal)/(restaurant)/${item.id}`} asChild> */}
             <TouchableOpacity style={styles.card}>
               <Image source={item.image!} style={styles.image} />
               <View style={styles.info}>
@@ -47,7 +47,6 @@ const RestaurantList = () => {
                 <Ionicons name="happy-outline" size={16} color={Colors.muted} />
               </View>
             </TouchableOpacity>
-          {/* </Link> */}
         </View>
       ))}
     </>

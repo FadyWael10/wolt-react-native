@@ -1,7 +1,9 @@
+import useUserStore from '@/hooks/use-userstore';
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { StyleSheet, Text, TouchableOpacity } from 'react-native';
 
 const GoogleAuthButton = () => {
+
   return (
     <TouchableOpacity style={styles.googleButton}>
       <Ionicons name="logo-google" size={18} color={'#fff'} />

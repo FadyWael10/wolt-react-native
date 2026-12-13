@@ -1,16 +1,13 @@
-import { View, Text, Button } from 'react-native'
-import React from 'react'
 import useUserStore from '@/hooks/use-userstore';
-
+import { Button, Text, View } from 'react-native';
 const Page = () => {
-    const { setIsGuest } = useUserStore();
-    
+  const { setIsGuest } = useUserStore();
+
   return (
     <View>
-      <Text>My Inside Page</Text>
-      <Button title='Go Login' onPress={() => setIsGuest(false)} />
+      <Text>MY inside page</Text>
+      <Button title="Go login" onPress={() => setIsGuest(false)} />
     </View>
-  )
-}
-
-export default Page
+  );
+};
+export default Page;
