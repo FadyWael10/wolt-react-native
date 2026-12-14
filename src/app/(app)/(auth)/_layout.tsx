@@ -12,6 +12,8 @@ const Layout = () => {
     <Stack>
         <Stack.Screen name='(tabs)' options={{headerShown:false}} />
 
+        <Stack.Screen name='(modal)/map' options={{headerShown:false}} />
+
         <Stack.Screen name='(modal)/location' options={{
           presentation: 'formSheet',
           sheetAllowedDetents: [0.7],
