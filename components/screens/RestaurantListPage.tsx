@@ -5,6 +5,7 @@ import { StyleSheet, Text, View } from 'react-native';
 import Animated, { useAnimatedScrollHandler, useSharedValue } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import RestaurantHeader from '../RestaurantHeader';
+
 const HEADER_HEIGHT = 60;
 const RestaurantListPage = () => {
   const insets = useSafeAreaInsets();
@@ -19,6 +20,7 @@ const RestaurantListPage = () => {
   return (
     <View style={styles.container}>
       <RestaurantHeader title="Restaurants" scrollOffset={scrollOffset}/>
+      
       <Animated.ScrollView
       onScroll={scrollHandler}
       scrollEventThrottle={16}
