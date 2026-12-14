@@ -1,9 +1,10 @@
 import { View, Text, TouchableOpacity } from 'react-native'
 import React from 'react'
-import { Stack, useRouter } from 'expo-router'
+import {Stack, useRouter } from 'expo-router'
 import { Touchable } from 'react-native-gesture-handler';
 import { Ionicons } from '@expo/vector-icons';
 import { Colors } from '@/constants/theme';
+import Transition from 'react-native-screen-transitions';
 
 const Layout = () => {
   const router = useRouter();
@@ -12,7 +13,13 @@ const Layout = () => {
     <Stack>
         <Stack.Screen name='(tabs)' options={{headerShown:false}} />
 
-        <Stack.Screen name='(modal)/map' options={{headerShown:false}} />
+        <Stack.Screen name='(modal)/(restaurant)/[id]' options={{
+          ...Transition.Presets.DraggableCard(),
+        }} />
+
+        <Stack.Screen name='(modal)/map' options={{
+          ...Transition.Presets.ZoomIn(),
+        }} />
 
         <Stack.Screen name='(modal)/location' options={{
           presentation: 'formSheet',
