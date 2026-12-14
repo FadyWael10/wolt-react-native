@@ -30,6 +30,7 @@ const RestaurantList = () => {
     <>
       {restaurants?.map((item) => (
         <View key={item.id}>
+          <Link href={`/(app)/(auth)/(modal)/restaurant/${item.id}`} asChild>
             <TouchableOpacity style={styles.card}>
               <Image source={item.image!} style={styles.image} />
               <View style={styles.info}>
@@ -47,6 +48,7 @@ const RestaurantList = () => {
                 <Ionicons name="happy-outline" size={16} color={Colors.muted} />
               </View>
             </TouchableOpacity>
+          </Link>
         </View>
       ))}
     </>

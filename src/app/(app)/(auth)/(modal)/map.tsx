@@ -76,7 +76,7 @@ const Page = () => {
   }
 
   const markerSelected = (e: any) => {
-    router.push(`/(modal)/(restaurant)/${e.id}`);
+    router.push(`/(app)/(auth)/(modal)/restaurant/${e.id}`);
   };
 
   if (Platform.OS === 'ios') {
@@ -123,7 +123,7 @@ const Page = () => {
               <TouchableOpacity
                 key={restaurant.id}
                 style={styles.card}
-                onPress={() => router.push(`/(modal)/(restaurant)/${restaurant.id}`)}>
+                onPress={() => router.push(`/(app)/(auth)/(modal)/restaurant/${restaurant.id}`)}>
                 <Image source={restaurant.image!} style={styles.cardImage} />
                 <View style={styles.cardContent}>
                   <View style={styles.cardHeader}>
