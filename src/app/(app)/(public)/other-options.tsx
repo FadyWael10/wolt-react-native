@@ -14,6 +14,7 @@ const Page = () => {
 
   const continueAsGuest = () => {
     setIsGuest(true);
+    router.replace('/(app)/(auth)/(tabs)/restaurants');
    
   };
 

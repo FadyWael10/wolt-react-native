@@ -14,11 +14,13 @@ const Layout = () => {
         <Stack.Screen name='(tabs)' options={{headerShown:false}} />
 
         <Stack.Screen name='(modal)/(restaurant)/[id]' options={{
-          ...Transition.Presets.DraggableCard(),
+          headerShown: false,
+          // ...Transition.Presets.DraggableCard(),
         }} />
 
         <Stack.Screen name='(modal)/map' options={{
-          ...Transition.Presets.ZoomIn(),
+          headerShown: false,
+          // ...Transition.Presets.ZoomIn(),
         }} />
 
         <Stack.Screen name='(modal)/location' options={{
@@ -49,6 +51,32 @@ const Layout = () => {
             </TouchableOpacity>
           )
         }} />
+
+        <Stack.Screen
+        name="(modal)/(menu)/[id]"
+        options={{
+          presentation: 'formSheet',
+          sheetAllowedDetents: [1],
+          title: '',
+          headerShadowVisible: false,
+          sheetCornerRadius: 16,
+          sheetGrabberVisible: true,
+          sheetExpandsWhenScrolledToEdge: true,
+          headerShown: false,
+          contentStyle: {
+            backgroundColor: '#fff',
+          },
+        }}
+      />
+
+      <Stack.Screen
+        name="order"
+        options={{
+          headerShown: false,
+          // enableTransitions: true,
+          // ...Transition.presets.SharedXImage(),
+        }}
+      />
     </Stack>
 
   )
